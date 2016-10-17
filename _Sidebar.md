@@ -1,0 +1,38 @@
+**Methods**
+
+- [aggregate()](https://github.com/A1rPun/jinq.js/wiki/aggregate())
+- [all()](https://github.com/A1rPun/jinq.js/wiki/all())
+- any()
+- average()
+- concat()
+- contains()
+- count()
+- defaultIfEmpty()
+- distinct()
+- elementAt() // elementAtOrDefault
+- except()
+- first() // firstOrDefault
+- groupBy()
+- groupJoin()
+- intersect()
+- join()
+- last() // lastOrDefault
+- max()
+- min()
+- orderBy()
+- reverse()
+- sequenceEqual()
+- select()
+- selectMany()
+- single() // singleOrDefault
+- skip()
+- skipWhile()
+- sum()
+- take()
+- takeWhile()
+- toArray() // toList
+- toDictionary()
+- toLookup()
+- union()
+- where()
+- zip()
