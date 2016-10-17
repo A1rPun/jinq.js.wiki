@@ -9,14 +9,14 @@
 - count()
 - defaultIfEmpty()
 - distinct()
-- elementAt() // elementAtOrDefault
+- elementAt()
 - except()
-- first() // firstOrDefault
+- first()
 - groupBy()
 - groupJoin()
 - intersect()
 - join()
-- last() // lastOrDefault
+- last()
 - max()
 - min()
 - orderBy()
@@ -24,13 +24,13 @@
 - sequenceEqual()
 - select()
 - selectMany()
-- single() // singleOrDefault
+- single()
 - skip()
 - skipWhile()
 - sum()
 - take()
 - takeWhile()
-- toArray() // toList
+- toArray()
 - toDictionary()
 - toLookup()
 - union()
